@@ -1,0 +1,53 @@
+MDScreen:
+    md_bg_color: 0.08, 0.09, 0.12, 1
+
+    MDCard:
+        orientation: "vertical"
+        size_hint: .9, .75
+        pos_hint: {"center_x": .5, "center_y": .5}
+
+        padding: "25dp"
+        spacing: "20dp"
+
+        radius: [25, 25, 25, 25]
+        elevation: 8
+        md_bg_color: 0.16, 0.17, 0.22, 1
+
+        MDLabel:
+            text: "ARSENIC"
+            halign: "center"
+            font_style: "H4"
+            bold: True
+
+        MDTextField:
+            id: celsius
+            hint_text: "Celsius (°C)"
+            mode: "rectangle"
+            input_filter: "float"
+
+        MDRaisedButton:
+            text: "CONVERT"
+            pos_hint: {"center_x": .5}
+            on_release: app.convert()
+
+        MDSeparator:
+
+        MDLabel:
+            text: "Fahrenheit"
+            halign: "center"
+            font_style: "Subtitle1"
+
+        MDLabel:
+            text: app.fahrenheit
+            halign: "center"
+            font_style: "H5"
+
+        MDLabel:
+            text: "Kelvin"
+            halign: "center"
+            font_style: "Subtitle1"
+
+        MDLabel:
+            text: app.kelvin
+            halign: "center"
+            font_style: "H5"
